@@ -1,0 +1,23 @@
+(() => {
+  'use strict';
+  const config=window.CARVALHOS_CONFIG||{}, preview=new URLSearchParams(location.search).get('preview')==='1' && parent!==window;
+  const safeText=(v,f='')=>typeof v==='string'?v.slice(0,5000):f;
+  function media(v){if(typeof v!=='string')return null;try{const u=new URL(v,location.origin);if(u.origin===location.origin&&u.pathname.startsWith('/assets/'))return u.href;if(u.protocol==='https:'&&config.url&&u.origin===new URL(config.url).origin&&u.pathname.startsWith('/storage/v1/object/public/carvalhos-media/'))return u.href;}catch{}return null;}
+  function setMedia(el,value){const url=media(value);if(url&&el.getAttribute('src')!==url){el.src=url;if(el.tagName==='VIDEO')el.load();}}
+  const textNodes=new WeakMap();document.querySelectorAll('[data-cms-text]').forEach(el=>textNodes.set(el,[...el.childNodes].filter(n=>n.nodeType===3&&n.textContent.trim())));
+  function apply(c){if(!c||!c.fields)return; const f=c.fields;
+    document.querySelectorAll('[data-cms-text]').forEach(el=>{const nodes=textNodes.get(el)||[]; for(const pair of el.dataset.cmsText.split(' ')){const [k,j]=pair.split(':');const n=nodes[Number(j)];if(n&&typeof f[k]==='string'){const old=n.nodeValue; n.nodeValue=(old.match(/^\s*/)||[''])[0]+safeText(f[k])+(old.match(/\s*$/)||[''])[0];}}});
+    document.querySelectorAll('[data-cms-media]').forEach(el=>setMedia(el,f[el.dataset.cmsMedia]));
+    const icon=media(f.logo);if(icon)document.querySelector('[data-cms-icon]').href=icon;
+    const phone=String(f.phone||'').replace(/\D/g,'');if(/^\d{10,15}$/.test(phone)){document.querySelectorAll('a[href^="https://wa.me/"]').forEach(a=>{const u=new URL(a.href);u.pathname='/'+phone;a.href=u.href;});document.querySelectorAll('a[href^="tel:"]').forEach(a=>a.href='tel:+'+phone);const label=phone.length===13&&phone.startsWith('55')?`(${phone.slice(2,4)}) ${phone.slice(4,9)}-${phone.slice(9)}`:'+'+phone;document.querySelectorAll('[data-cms-phone-display]').forEach(el=>{const n=[...el.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(n)n.nodeValue=' '+label;});}
+    try{const u=new URL(f.map);if(u.protocol==='https:'&&['www.google.com','maps.google.com','maps.app.goo.gl','goo.gl','google.com'].includes(u.hostname))document.querySelector('[data-cms-link=map]').href=u.href;}catch{}
+    if(Array.isArray(c.services)){const grid=document.querySelector('#servicos .grid3');grid.replaceChildren();for(const item of c.services.slice(0,30)){if(!item||item.visible===false)continue;const card=document.createElement('div');card.className='card rv in';const ic=document.createElement('div');ic.className='ic';const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','ico');const use=document.createElementNS(svg.namespaceURI,'use');use.setAttribute('href','#'+(['i-spark','i-drop','i-sofa','i-shield','i-light','i-car'].includes(item.icon)?item.icon:'i-car'));svg.append(use);ic.append(svg);const h=document.createElement('h3');h.textContent=safeText(item.title);const p=document.createElement('p');p.textContent=safeText(item.description);card.append(ic,h,p);grid.append(card);}}
+    if(Array.isArray(c.gallery)){const grid=document.querySelector('#galeria .gallery');grid.replaceChildren();for(const item of c.gallery.slice(0,50)){if(!item||item.visible===false||!media(item.src))continue;const box=document.createElement('div');box.className='imgbox rv in';const img=document.createElement('img');img.loading='lazy';img.alt=safeText(item.alt);img.src=media(item.src);box.append(img);grid.append(box);}}
+  }
+  // The original HTML is a fallback if the network is unavailable.
+  let previewReceived=false;
+  if(preview){document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&!a.getAttribute('href')?.startsWith('#'))e.preventDefault();});addEventListener('message',e=>{if(e.origin===location.origin&&e.source===parent&&e.data?.type==='carvalhos-preview'){previewReceived=true;apply(e.data.content);}});parent.postMessage({type:'carvalhos-ready'},location.origin);}
+  let lastRevision=null;
+  async function load(){if(!config.url||!config.key||previewReceived)return;try{const r=await fetch(config.url.replace(/\/$/,'')+'/rest/v1/cms_content?id=eq.1&select=content,revision',{headers:{apikey:config.key},cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);const rows=await r.json();if(rows[0]&&!previewReceived&&rows[0].revision!==lastRevision){apply(rows[0].content);lastRevision=rows[0].revision;}}catch(e){console.warn('Conteúdo original mantido: não foi possível atualizar o CMS.');}}
+  load();if(!preview){addEventListener('focus',load);setInterval(()=>{if(!document.hidden)load();},30000);}
+})();

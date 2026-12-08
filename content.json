@@ -1,0 +1,746 @@
+{
+  "fields": [
+    {
+      "key": "logo",
+      "group": "Marca",
+      "label": "Logotipo",
+      "type": "image",
+      "help": "Imagem da marca. Prefira PNG ou WebP, quadrado, com boa resolução."
+    },
+    {
+      "key": "brand",
+      "group": "Marca",
+      "label": "Nome da empresa",
+      "type": "text",
+      "help": "Nome exibido no cabeçalho e rodapé."
+    },
+    {
+      "key": "brand_sub",
+      "group": "Marca",
+      "label": "Descrição curta da marca",
+      "type": "text",
+      "help": "Linha pequena abaixo do nome da empresa."
+    },
+    {
+      "key": "phone",
+      "group": "Contato",
+      "label": "WhatsApp / telefone",
+      "type": "phone",
+      "help": "Digite país, DDD e número, apenas números. Atualiza todos os links de WhatsApp e telefone."
+    },
+    {
+      "key": "city",
+      "group": "Contato",
+      "label": "Cidade / estado",
+      "type": "text",
+      "help": "Atualiza a localização curta no cabeçalho, contato e rodapé."
+    },
+    {
+      "key": "map",
+      "group": "Contato",
+      "label": "Link do mapa",
+      "type": "url",
+      "help": "Cole o link HTTPS do Google Maps da empresa."
+    },
+    {
+      "key": "t001",
+      "group": "Marca",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t002",
+      "group": "Marca",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t003",
+      "group": "Página inicial",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t004",
+      "group": "Página inicial",
+      "label": "Título principal",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t005",
+      "group": "Página inicial",
+      "label": "Parte amarela do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t006",
+      "group": "Página inicial",
+      "label": "Descrição da seção",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t007",
+      "group": "Página inicial",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t008",
+      "group": "Página inicial",
+      "label": "Texto do botão / link 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t009",
+      "group": "Página inicial",
+      "label": "Texto de destaque",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t010",
+      "group": "Página inicial",
+      "label": "Título do benefício",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t011",
+      "group": "Página inicial",
+      "label": "Texto de destaque 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t012",
+      "group": "Página inicial",
+      "label": "Título do benefício 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t013",
+      "group": "Página inicial",
+      "label": "Texto de destaque 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t014",
+      "group": "Página inicial",
+      "label": "Título do benefício 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t015",
+      "group": "Página inicial",
+      "label": "Texto de destaque 4",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "m021",
+      "group": "Página inicial",
+      "label": "Imagem da seção",
+      "type": "image",
+      "help": "Envie um arquivo ou mantenha a mídia atual. Use imagens JPEG, PNG ou WebP; vídeos MP4 de até 40 MB."
+    },
+    {
+      "key": "t016",
+      "group": "Serviços",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t017",
+      "group": "Serviços",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t018",
+      "group": "Serviços",
+      "label": "Descrição da seção",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t019",
+      "group": "Serviços",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t020",
+      "group": "Proteção",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t021",
+      "group": "Proteção",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t022",
+      "group": "Proteção",
+      "label": "Descrição da seção",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t023",
+      "group": "Proteção",
+      "label": "Item da lista",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t024",
+      "group": "Proteção",
+      "label": "Item da lista 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t025",
+      "group": "Proteção",
+      "label": "Item da lista 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t026",
+      "group": "Proteção",
+      "label": "Item da lista 4",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t027",
+      "group": "Proteção",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t028",
+      "group": "Proteção",
+      "label": "Texto",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "m035",
+      "group": "Proteção",
+      "label": "Imagem da seção",
+      "type": "image",
+      "help": "Envie um arquivo ou mantenha a mídia atual. Use imagens JPEG, PNG ou WebP; vídeos MP4 de até 40 MB."
+    },
+    {
+      "key": "t029",
+      "group": "Sobre a empresa",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t030",
+      "group": "Sobre a empresa",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t031",
+      "group": "Sobre a empresa",
+      "label": "Texto",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t032",
+      "group": "Sobre a empresa",
+      "label": "Texto 2",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t033",
+      "group": "Sobre a empresa",
+      "label": "Item da lista",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t034",
+      "group": "Sobre a empresa",
+      "label": "Item da lista 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t035",
+      "group": "Sobre a empresa",
+      "label": "Item da lista 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t036",
+      "group": "Sobre a empresa",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "m044",
+      "group": "Sobre a empresa",
+      "label": "Imagem da seção",
+      "type": "image",
+      "help": "Envie um arquivo ou mantenha a mídia atual. Use imagens JPEG, PNG ou WebP; vídeos MP4 de até 40 MB."
+    },
+    {
+      "key": "t037",
+      "group": "Galeria",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t038",
+      "group": "Galeria",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t039",
+      "group": "Galeria",
+      "label": "Descrição da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t040",
+      "group": "Vídeo",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t041",
+      "group": "Vídeo",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t042",
+      "group": "Vídeo",
+      "label": "Descrição da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t043",
+      "group": "Vídeo",
+      "label": "Texto",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t044",
+      "group": "Vídeo",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "m053",
+      "group": "Vídeo",
+      "label": "Vídeo de apresentação",
+      "type": "video",
+      "help": "Envie um arquivo ou mantenha a mídia atual. Use imagens JPEG, PNG ou WebP; vídeos MP4 de até 40 MB."
+    },
+    {
+      "key": "t045",
+      "group": "Diferenciais",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t046",
+      "group": "Diferenciais",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t047",
+      "group": "Diferenciais",
+      "label": "Descrição da seção",
+      "type": "textarea",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t048",
+      "group": "Diferenciais",
+      "label": "Texto de destaque",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t049",
+      "group": "Diferenciais",
+      "label": "Texto de destaque 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t050",
+      "group": "Diferenciais",
+      "label": "Texto de destaque 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t051",
+      "group": "Contato",
+      "label": "Texto acima do título",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t052",
+      "group": "Contato",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t053",
+      "group": "Contato",
+      "label": "Descrição da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t054",
+      "group": "Contato",
+      "label": "Rótulo",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t055",
+      "group": "Contato",
+      "label": "Rótulo 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t056",
+      "group": "Contato",
+      "label": "Texto",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t057",
+      "group": "Contato",
+      "label": "Rótulo 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t058",
+      "group": "Contato",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t059",
+      "group": "Contato",
+      "label": "Texto do botão / link 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t060",
+      "group": "Contato",
+      "label": "Destaque",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t061",
+      "group": "Contato",
+      "label": "Texto 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t062",
+      "group": "Contato",
+      "label": "Texto 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t063",
+      "group": "Chamada final",
+      "label": "Título da seção",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t064",
+      "group": "Chamada final",
+      "label": "Texto",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t065",
+      "group": "Chamada final",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t066",
+      "group": "Rodapé",
+      "label": "Texto",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t067",
+      "group": "Rodapé",
+      "label": "Título do bloco",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t068",
+      "group": "Rodapé",
+      "label": "Texto do botão / link",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t069",
+      "group": "Rodapé",
+      "label": "Texto do botão / link 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t070",
+      "group": "Rodapé",
+      "label": "Texto do botão / link 3",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t071",
+      "group": "Rodapé",
+      "label": "Texto do botão / link 4",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t072",
+      "group": "Rodapé",
+      "label": "Título do bloco 2",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t073",
+      "group": "Rodapé",
+      "label": "Texto do botão / link 5",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t074",
+      "group": "Rodapé",
+      "label": "Direitos autorais",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    },
+    {
+      "key": "t075",
+      "group": "Contato",
+      "label": "Texto de destaque",
+      "type": "text",
+      "help": "Texto que aparece nesta parte do site. A prévia mostra a posição exata."
+    }
+  ],
+  "defaults": {
+    "fields": {
+      "logo": "/assets/68d0ef3258c02b0b.jpg",
+      "brand": "CARVALHO'S DETAIL",
+      "brand_sub": "ESTÉTICA AUTOMOTIVA · PVH/RO",
+      "phone": "5569999059869",
+      "city": "Porto Velho · RO",
+      "map": "https://www.google.com/maps/search/?api=1&query=Porto+Velho+RO",
+      "t001": "Agende seu serviço pelo WhatsApp",
+      "t002": "Pedir orçamento",
+      "t003": "Estética automotiva · Porto Velho · RO",
+      "t004": "Seu carro merece brilho e",
+      "t005": "proteção de verdade.",
+      "t006": "Polimento técnico, vitrificação, higienização e recuperação de faróis. Cuidado em cada detalhe para o seu carro ficar bonito e protegido por muito mais tempo.",
+      "t007": "Pedir orçamento",
+      "t008": "Conhecer os serviços",
+      "t009": "Resultado real",
+      "t010": "Estética especializada",
+      "t011": "Serviços focados em automóveis",
+      "t012": "Proteção da pintura",
+      "t013": "Vitrificação e polimento técnico",
+      "t014": "Agendamento fácil",
+      "t015": "Direto pelo WhatsApp",
+      "m021": "/assets/f4c2e088b78fe645.webp",
+      "t016": "O que fazemos",
+      "t017": "Tudo o que seu carro precisa, em um só lugar.",
+      "t018": "Da lavagem detalhada à proteção avançada da pintura, a Carvalho's Detail cuida do seu carro por dentro e por fora.",
+      "t019": "Consultar um serviço",
+      "t020": "Seu carro está desprotegido?",
+      "t021": "Não espere o desgaste virar um problema maior.",
+      "t022": "Sol forte, chuva, poeira e sujeira fazem a pintura e os faróis perderem brilho com o tempo. Quanto antes você protege, mais fácil é manter.",
+      "t023": "Faróis amarelados ou opacos",
+      "t024": "Pintura sem brilho ou com aspecto envelhecido",
+      "t025": "Interior com odor ou manchas",
+      "t026": "Carro difícil de manter limpo",
+      "t027": "Falar com a Carvalho's Detail",
+      "t028": "Trabalho real · Recuperação de faróis",
+      "m035": "/assets/c42ac6580f1bfb12.webp",
+      "t029": "Conheça a Carvalho's Detail",
+      "t030": "Mais do que lavar carros. Cuidar de cada detalhe.",
+      "t031": "Quem ama o próprio carro sabe que o acabamento faz diferença. Na Carvalho's Detail, em Porto Velho, você encontra polimento, vitrificação, higienização e recuperação de faróis em um só lugar.",
+      "t032": "Nosso compromisso é entender o que o seu carro precisa e orientar o serviço com clareza, seja para uma lavagem detalhada ou para uma proteção de longa duração.",
+      "t033": "Atendimento focado em estética automotiva",
+      "t034": "Produtos e técnicas voltados à proteção da pintura",
+      "t035": "Agendamento simples pelo WhatsApp",
+      "t036": "Converse com nossa equipe",
+      "m044": "/assets/68d0ef3258c02b0b.jpg",
+      "t037": "Antes e depois",
+      "t038": "Resultado que dá para ver.",
+      "t039": "Veja alguns registros reais dos serviços feitos na Carvalho's Detail.",
+      "t040": "A rotina na Carvalho's Detail",
+      "t041": "Veja o trabalho de perto.",
+      "t042": "Registro real do nosso trabalho. Toque no vídeo para assistir com áudio.",
+      "t043": "Serviços e cuidados com seu carro",
+      "t044": "Conversar pelo WhatsApp",
+      "m053": "/assets/aad08c484120d522.mp4",
+      "t045": "Por que escolher",
+      "t046": "Cuidado que se nota no resultado.",
+      "t047": "Do primeiro contato à entrega do carro, o foco é um acabamento limpo e uma proteção que dure.",
+      "t048": "Serviços principais de estética",
+      "t049": "Atendimento direto pelo WhatsApp",
+      "t050": "Atendimento em Porto Velho/RO",
+      "t051": "Onde estamos",
+      "t052": "Sua estética automotiva em Porto Velho, RO.",
+      "t053": "Chame a equipe, conte o que o seu carro precisa e agende seu serviço.",
+      "t054": "Cidade",
+      "t055": "WhatsApp",
+      "t056": "Combine dia e horário pelo WhatsApp",
+      "t057": "Agendamento",
+      "t058": "Chamar no WhatsApp",
+      "t059": "Ver no mapa",
+      "t060": "Carvalho's Detail",
+      "t061": "Estética Automotiva · Porto Velho/RO",
+      "t062": "Peça o endereço exato pelo WhatsApp.",
+      "t063": "Vamos cuidar do seu carro?",
+      "t064": "Fale direto com a Carvalho's Detail e agende seu serviço.",
+      "t065": "Solicitar atendimento",
+      "t066": "Polimento, vitrificação, higienização e recuperação de faróis em Porto Velho, Rondônia.",
+      "t067": "Navegação",
+      "t068": "Serviços",
+      "t069": "Proteção",
+      "t070": "Galeria",
+      "t071": "Contato",
+      "t072": "Contato",
+      "t073": "WhatsApp",
+      "t074": "© 2026 Carvalho's Detail. Todos os direitos reservados.",
+      "t075": "Fale com a gente"
+    },
+    "services": [
+      {
+        "id": "s1",
+        "title": "Polimento técnico",
+        "description": "Correção de marcas e perda de brilho da pintura, devolvendo profundidade e acabamento ao seu carro.",
+        "icon": "i-spark",
+        "visible": true
+      },
+      {
+        "id": "s2",
+        "title": "Lavagem detalhada",
+        "description": "Limpeza minuciosa da pintura, rodas, caixas de roda e frestas que a lavagem comum não alcança.",
+        "icon": "i-drop",
+        "visible": true
+      },
+      {
+        "id": "s3",
+        "title": "Higienização",
+        "description": "Limpeza profunda de bancos, carpetes e acabamentos internos para um interior limpo e agradável.",
+        "icon": "i-sofa",
+        "visible": true
+      },
+      {
+        "id": "s4",
+        "title": "Vitrificação",
+        "description": "Camada de proteção que ajuda a preservar a pintura e facilita a limpeza no dia a dia.",
+        "icon": "i-shield",
+        "visible": true
+      },
+      {
+        "id": "s5",
+        "title": "Recuperação de faróis",
+        "description": "Restauração de faróis amarelados e opacos, melhorando a aparência e a visibilidade do seu carro.",
+        "icon": "i-light",
+        "visible": true
+      },
+      {
+        "id": "s6",
+        "title": "Proteção da pintura",
+        "description": "Soluções para defender a pintura contra sol, chuva, poeira e outros agentes agressivos.",
+        "icon": "i-car",
+        "visible": true
+      }
+    ],
+    "gallery": [
+      {
+        "id": "g1",
+        "src": "/assets/f4c2e088b78fe645.webp",
+        "alt": "Antes e depois de recuperação de farol",
+        "visible": true
+      },
+      {
+        "id": "g2",
+        "src": "/assets/c42ac6580f1bfb12.webp",
+        "alt": "Farol amarelado recuperado com polimento",
+        "visible": true
+      }
+    ]
+  }
+}
